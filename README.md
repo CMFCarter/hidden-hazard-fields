@@ -27,7 +27,7 @@ python -m pip install -e .
 python scripts/run_experiment.py EXPERIMENT_ID --from-scratch --device cuda
 ```
 
-Choose an `EXPERIMENT_ID` from `experiments.csv`. The package README describes
+Choose an `EXPERIMENT_ID` from `experiments.csv`. The README file describes
 installation, entry points, and experiment dependencies. The supplement package
 provides supporting result tables and reporting data.
 
