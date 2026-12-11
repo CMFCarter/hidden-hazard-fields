@@ -2,9 +2,7 @@
 
 **Code and supplementary materials**
 
-Yongtao Shi, Jiahao Bao, Shunyao Shen, Hongbo Yu, and Suncheng Xiang
-
-This repository accompanies the paper above. The study examines what termination
+This repository accompanies the AAAI'27 paper above. The study examines what termination
 locations, event times, pairing information, and incidence reveal about hidden
 hazard fields under fixed stochastic dynamics.
 
